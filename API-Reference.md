@@ -11,14 +11,14 @@
  - password: 비밀번호
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 로그인된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 로그인된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
 
 ## GET /user/signout
 
 현재 세션을 삭제합니다. 로그인 상태에서만 사용할 수 있습니다.
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
 
 ## POST /user/signup
 
@@ -29,7 +29,7 @@
  - password: 가입할 사용자의 비밀번호
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 가입된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 가입된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
 
 ## POST /user/update
 
@@ -40,14 +40,14 @@
  - password: 새 비밀번호. 요청에 포함되지 않은 경우에는 사용자 정보가 변경되지 않음.
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 변경된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 변경된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
 
 ## GET /user/remove
 
 현재 로그인된 사용자와 세션을 삭제합니다.
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
 
 # /document
 
@@ -61,8 +61,8 @@
  - documentId (URL): 조회할 문서의 ID
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 조회된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
- - document: [[DocumentObject|object-reference#document]]. 오류가 발생한 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 조회된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - document: [[DocumentObject|Object-Reference#documentobject]]. 오류가 발생한 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
 
 ## GET /document/history/:indexId
 
@@ -72,7 +72,7 @@
  - indexId (URL): 조회할 문서 색인의 ID
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 조회된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 조회된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
  - history: 변경 순서에 따라 정렬된 문서 ID의 [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array). 오류가 발생한 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
 
 
@@ -85,7 +85,7 @@
  - markdown: KFM(Kokoto flavored markdown)으로 작성된, 생성할 문서의 내용.
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 조회된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 조회된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
  - index._id: 생성된 문서 색인의 ID
 
 ## POST /document/update/:indexId
@@ -98,7 +98,7 @@
  - markdown: KFM(Kokoto flavored markdown)으로 작성된, 새 문서의 내용.
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 조회된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 조회된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
 
 ## GET /document/remove/:indexId
 
@@ -108,7 +108,7 @@
  - indexId: 보관을 기록할 문서 색인의 ID
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
 
 ## POST /document/search
 
@@ -119,7 +119,7 @@
  - after: 이전에 마지막으로 검색된 문서의 ID. 페이징을 위해 사용합니다. [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null)인 경우 검색 결과의 첫 페이지로 응답합니다.
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
  - documents: `{ _id: '검색된 문서의 ID' }`로 이루어진 [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array). 오류가 발생한 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
 
 # /tag
@@ -131,8 +131,8 @@
 생성된 모든 태그의 정보를 조회합니다.
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
- - document: [[TagObject|object-reference#tag]]로 만들어진 [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array). 오류가 발생한 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - document: [[TagObject|Object-Reference#tagobject]]로 이루어진 [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array). 오류가 발생한 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
 
 ## GET /tag/findOrAdd/:title
 
@@ -142,7 +142,7 @@
  - title (URL): 찾을 태그의 제목
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
  - tag._id: 조회(생성)된 태그의 ID
 
 ## POST /tag/paint/:id
@@ -154,4 +154,4 @@
  - color: 새 색상의 HEX 색상코드 (예를 들어, #333333)
 
 * 응답
- - error: [[ErrorObject|object-reference#error]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
