@@ -49,5 +49,9 @@
 
 # ErrorObject
 
-작업 도중 발생한 오류에 관한 정보를 담고 있습니다.
-기본적으로 `오류 이름: 상세 내용` 형식의 [String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)입니다.
+```javascript
+{
+  name:    String,       // 오류 이름
+  message: String        // 오류 상세 메시지
+}
+```
