@@ -2,6 +2,13 @@
 
 사용자 추가, 제거, 변경과 세션 관리 등이 관련된 API
 
+## GET /user/status
+
+로그인 여부를 확인합니다.
+
+* 응답
+ - signedIn: [Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean). 로그인 여부.
+
 ## POST /user/signin
 
 요청된 사용자 정보로 로그인합니다.
@@ -105,7 +112,7 @@
 기존의 문서를 보관하고 문서 색인에 기록합니다. 로그인 상태에서만 사용할 수 있습니다.
 
 * 요청
- - indexId: 보관을 기록할 문서 색인의 ID
+ - indexId (URL): 보관을 기록할 문서 색인의 ID
 
 * 응답
  - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
