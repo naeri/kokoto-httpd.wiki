@@ -4,10 +4,10 @@
 
 ## GET /user/status
 
-로그인 여부를 확인합니다.
+현재 세션에 로그인된 사용자의 정보를 조회합니다. 로그인 상태에서만 사용할 수 있습니다.
 
 * 응답
- - signedIn: [Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean). 로그인 여부.
+ - user: `user.password`가 제거된 [[UserObject|Object-Reference#userobject]]
 
 ## POST /user/signin
 
