@@ -19,6 +19,7 @@
 
 * 응답
  - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 로그인된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - user: `user.password`가 제거된 [[UserObject|Object-Reference#userobject]]
 
 ## GET /user/signout
 
