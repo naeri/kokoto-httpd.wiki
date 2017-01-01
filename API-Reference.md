@@ -137,7 +137,7 @@
 
 ## GET /tag/list
 
-생성된 모든 태그의 정보를 조회합니다.
+생성된 모든 태그의 정보를 조회합니다. 사용 빈도가 높은 태그 순으로 정렬합니다.
 
 * 응답
  - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
