@@ -129,7 +129,7 @@
 
 * 응답
  - error: [[ErrorObject|Object-Reference#errorobject]]. 성공적으로 처리된 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
- - documents: `{ _id: '검색된 문서의 ID' }`로 이루어진 [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array). 오류가 발생한 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
+ - documents: [[DocumentObject|Object-Reference#documentobject]]로 이루어진 [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array). 오류가 발생한 경우 [null](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/null).
 
 # /tag
 
