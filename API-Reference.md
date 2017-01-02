@@ -9,6 +9,13 @@
 * 응답
  - user: `user.password`가 제거된 [[UserObject|Object-Reference#userobject]]
 
+## GET /user/picture/:id
+
+사용자가 설정한 프로필 사진을 조회합니다. 설정된 사진이 없는 경우 `/static/user/default.png`로 응답합니다.
+
+* 요청
+ - id (URL): 조회하려는 프로필 사진을 설정한 사용자의 ID
+
 ## POST /user/signin
 
 요청된 사용자 정보로 로그인합니다.
